@@ -1,0 +1,36 @@
+{
+  "name": "saas-ndr-rule40-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI modeling SaaS ARR bridge, NDR, GRR, Quick Ratio, Magic Number, Burn Multiple, Rule of 40, and 12-month cohorts offline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "saas-ndr-rule40-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "saas",
+    "ndr",
+    "grr",
+    "rule-of-40",
+    "burn-multiple",
+    "magic-number",
+    "arr-bridge",
+    "cohort",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/saas-ndr-cohort-model/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/saas-ndr-rule40-cli.git"
+  },
+  "dependencies": {}
+}
